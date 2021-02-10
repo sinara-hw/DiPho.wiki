@@ -1,4 +1,11 @@
-Welcome to the DiPho wiki!
+# DiPho 
+
+Digital Photodiode with wired and wireless interfaces
+
+Design files (schematics, PCB layouts, BOMs) can be found at [DiPho/releases](https://github.com/sinara-hw/DiPho/releases).
+
+## Overview
+
 
 Enclosure:
 SM1 thread
