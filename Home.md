@@ -24,8 +24,7 @@ Two-board design
 2. digital board
 - USB-C (console, supply)
 - Ethernet (MQTT, passive PoE, over M8 connector)
-- Wifi, BLE socket
-- ESP32 CPU 
+- STM32 CPU 
 - precise  ADC
 
 
